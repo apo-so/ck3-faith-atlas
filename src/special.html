@@ -1,0 +1,331 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>信条图鉴 · 十字军之王 III</title><style>*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#ede6d5;--amber:#ebc78c;--mut:#b3b8b9;--line:#ccb88a47;--ok:#94d6a1;--bad:#ff9a86;--serif:"STZhongsong","SimSun","Songti SC",serif}
+body{margin:0;background:#0c151b;color:var(--ink);font:16px/1.6 "Microsoft YaHei","PingFang SC",sans-serif;min-height:100vh}
+body:before{content:"";position:fixed;z-index:-1;inset:0;background:linear-gradient(#06111aa6,#070f16ec 80%),var(--art4) center/cover}
+h1,h2,h3,p{margin:0}h1,h2,h3,.section,nav button,.flag strong,.brand{font-family:var(--serif);font-weight:bold;text-shadow:0 2px 3px #000}
+button,input,select{font:inherit;color:inherit;accent-color:#ceac72}
+button,select,summary,label:has(input){cursor:pointer}
+button,select,input[type=search],input[type=number]{background:linear-gradient(#37474f,#202c32);border:1px solid #85785f;border-radius:2px;box-shadow:inset 0 0 0 1px #1117,0 1px 3px #0005;padding:5px 12px;transition:background .15s}
+select{background:#202d34;padding:5px 9px;max-width:100%}
+input[type=search],input[type=number]{min-width:0;background:#0e181dbd;box-shadow:inset 1px 2px 6px #0007;border-color:#726852}
+button:hover:not(:disabled),select:hover,summary:hover{color:#fff3c9;border-color:#efce91;filter:brightness(1.14)}
+button:disabled,select:disabled{opacity:.5;cursor:default}
+button.on,button[aria-pressed=true]{background:linear-gradient(#795d37,#4a3b29);border-color:#f2ca83;color:#fff3cc}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #ffd998;outline-offset:2px}
+.shell{max-width:1470px;margin:auto;padding:21px clamp(12px,2.1vw,34px) 10px}
+header,aside,article{border:1px solid #9d8964;background:linear-gradient(#233341ae,#111b22b0),var(--bg) center/cover;box-shadow:inset 0 0 0 3px #0a131a99,inset 0 0 0 4px #d2b58629,0 6px 18px #0007}
+header,nav,.opts,.brand,.section,.find,.row,.ribbon,.toolbar,.flex,footer,.meta,.trait,.rel,.switch,.pillbar{display:flex;align-items:center}
+header{justify-content:space-between;padding:0 20px;gap:16px;min-height:84px;border-top:2px solid #d0b484}
+.brand{gap:12px;white-space:nowrap}.brand small{font:13px/1.3 var(--serif);color:var(--amber);letter-spacing:3px}h1{font-size:29px;line-height:1.2;letter-spacing:4px}
+.seal{font:39px/1 Georgia;color:#edce89;text-align:center;width:51px;background:var(--banner) center/100% 100%;padding:13px 0 17px;filter:drop-shadow(0 2px 4px #000)}
+nav{align-self:stretch;gap:6px}nav button{min-width:100px;height:100%;background:none;border:0;border-radius:0;box-shadow:none;color:#c6c8c7;font-size:19px;letter-spacing:1px;border-bottom:3px solid transparent}
+nav button.on{background:linear-gradient(transparent,#c79d592b);color:var(--amber);position:relative}
+nav button.on:after,.section i:after{content:"";position:absolute;width:7px;height:7px;transform:rotate(45deg);background:#e5be80;box-shadow:0 0 4px #000;bottom:-5px;left:calc(50% - 3px)}
+.opts{gap:15px}.opts label{font-size:13px;color:#d2b993}.opts select{display:block;color:var(--ink);font-size:15px;min-width:105px;padding:2px 5px}
+main{display:grid;grid-template-columns:clamp(378px,33%,452px) minmax(0,1fr);gap:16px;align-items:start;margin-top:16px}
+aside{padding:15px 18px 18px;background:linear-gradient(#152634aa,#0d171db3),var(--bg) center/cover}
+.section{justify-content:center;gap:16px;font-size:21px;letter-spacing:3px;color:#f6dfb4;margin:1px 0 13px}
+.section i{position:relative;background:linear-gradient(90deg,transparent,#d5af72);height:1px;flex:1}
+.section i:after{width:5px;height:5px;left:auto;right:0;bottom:-2px}.section i:last-child{transform:rotate(180deg)}
+.find{gap:7px}.find input{flex:1;width:100%}.find button{white-space:nowrap}
+#filters{padding-top:12px}
+#filters button,.pillbar button,.switch button{font-size:14px;padding:4px 10px}
+.flags{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 4px;margin:10px -5px 17px}
+.flag,.flag:hover:not(:disabled),.flag[aria-pressed=true]{background:none;box-shadow:none;border:0;padding:0;position:relative;display:block;min-width:0;width:100%}
+.flag .cloth{position:relative;display:block;aspect-ratio:13/20;width:100%;max-width:138px;margin:auto;transition:transform .18s;filter:drop-shadow(0 4px 4px #0009)}
+.cloth:before,.cloth:after{content:"";position:absolute;inset:0;background:var(--neutral) center/100% 100%}
+.cloth:after{opacity:0;background-image:var(--glow);pointer-events:none}
+.flag[aria-pressed=true] .cloth:before{background-image:var(--core);filter:sepia(.65) saturate(1.4) brightness(1.3)}
+.flag[aria-pressed=true] .cloth:after,.flag:hover .cloth:after{opacity:.66}
+.flag[aria-pressed=true] .cloth{filter:drop-shadow(0 0 3px #f7ce77)}
+.flag:hover .cloth{transform:translateY(-3px)}
+.cloth img{position:absolute;top:-5%;left:0;width:100%;height:100%;opacity:.94;filter:drop-shadow(0 2px 2px #0008)}
+.flag strong{position:absolute;bottom:10.5%;left:0;width:100%;line-height:1.18;color:#fff3d9;font-size:clamp(15px,1.27vw,19px);z-index:1}
+.flag small{display:block;font-size:14px;line-height:1.5;color:#c8cfd0;margin-top:-3px}.flag[aria-pressed=true] small{color:#ffdf9a}
+.rel{width:100%;text-align:left;gap:10px;padding:5px 10px;margin-top:6px;font-size:15px;background:linear-gradient(90deg,#46525a66,#151d2485);border-color:#ad97654d}.rel img{width:32px;height:37px;object-fit:cover}.rel span{margin-left:auto;color:var(--amber);font-size:13px}.rel small{font-size:14px}
+#tip{position:fixed;width:min(318px,90vw);z-index:10;padding:13px 16px;border:1px solid #cda969;outline:2px solid #0e1117;background:#121b22f7;box-shadow:0 4px 19px #000;pointer-events:none;font-size:14px}#tip b{font: bold 20px var(--serif);color:var(--amber)}
+.hero{min-height:150px;padding:22px 26px;display:flex;flex-direction:column;justify-content:center;position:relative;background:linear-gradient(90deg,#0b1219 0%,#101a24e6 23%,#10172000 75%),linear-gradient(0deg,#10161ec9,transparent 55%),var(--art) center 36%/cover;border-bottom:1px solid #bf9961}
+.hero h2{font-size:38px;letter-spacing:3px;line-height:1.4;color:#ffefce}.hero small{color:#eac88e;letter-spacing:2px}.hero p{font-size:16px;text-shadow:0 1px 4px #000,0 1px 2px #000;max-width:630px;margin-top:6px}
+.hero button{position:absolute;right:20px;top:18px;font-size:14px;background:#10181fd9;color:#ffdc9f}
+.body{padding:0 22px 20px}.ribbon{gap:9px 18px;padding:12px 0;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.ribbon b{font-size:19px}.ribbon label{color:#c7c5bb;font-size:14px}.ribbon .pill{margin-left:auto}
+.good{color:var(--ok)}.bad{color:var(--bad)}.gold,.meta b{color:var(--amber)}
+.muted,small,footer{color:var(--mut);font-size:14px}
+.gate{padding:10px 0 10px;font-size:15px;color:#d1d6d4}.gate b{color:#eccb91}.gate .bad{font-weight:bold}
+.piety{width:23px;height:23px;vertical-align:-5px;filter:brightness(0) invert(83%) sepia(30%) saturate(640%);margin:0 4px}
+.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.box{background:#0a131a55;border:1px solid #afaa884d;min-width:0;padding:0 15px 9px}
+h3{letter-spacing:1px;font-size:20px;color:#ecd1a0;line-height:1.5}
+.box h3{background:linear-gradient(90deg,#3e5260ab,#29384140);margin:0 -15px 5px;padding:7px 14px;border-bottom:1px solid var(--line)}
+.box.personal h3{background:linear-gradient(90deg,#5e4939ab,#46302624)}
+.box h3 small{font:13px "Microsoft Yahei",sans-serif;margin-left:10px;letter-spacing:0;color:#cacbc5}
+.row{justify-content:space-between;gap:8px;font-size:15px;padding:6px 0;line-height:1.5;border-bottom:1px solid #d6c19a1a}.row:last-child{border:0}.row b{white-space:nowrap;font-size:17px;font-family:Georgia,"Microsoft Yahei",sans-serif}
+.row span{overflow-wrap:anywhere}.row em{display:block;font-size:13px;font-style:normal;color:#b7c2c3}
+.meta{align-items:center;flex-wrap:wrap;gap:9px 24px;padding:12px 0;font-size:15px}.trait{gap:7px;flex-wrap:wrap}.trait img{width:34px;height:34px;vertical-align:middle;filter:drop-shadow(1px 2px 2px #0008)}
+.trait b{margin-right:3px}.trait button{padding:0;background:none;border:0;box-shadow:none}.trait .bad{color:var(--bad)}.trait .good{color:var(--ok)}
+.feature{border-top:1px solid #ac906758;background:linear-gradient(90deg,#4b42302b,transparent);padding:14px 15px;margin:0 0 10px}.feature h3{font-size:18px;margin-bottom:7px}
+.feature p,.desc,.explain,details p{font-size:15px;color:#d4d9d6;line-height:1.72;margin:5px 0}
+.flex,.toolbar,.switch,.pillbar{gap:8px;flex-wrap:wrap}.flex{margin:10px 0;gap:12px}.flex label{font-size:15px}.switch,.pillbar{margin:6px 0}.Toolbar{padding:9px}
+.flex select{margin-left:6px;padding:3px 7px}.big{font:bold 25px Georgia,"Microsoft Yahei",serif}
+details{border-top:1px solid var(--line);padding:10px 0;font-size:14px;overflow-wrap:anywhere}
+summary{color:var(--amber);font-size:15px}
+.link,footer button{background:none;border:0;box-shadow:none;color:#9bd5e5;padding:0;text-decoration:underline;text-underline-offset:4px}
+footer{margin:16px 0;gap:12px;justify-content:center;flex-wrap:wrap;opacity:.9;font-size:13px}
+td,th{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{background:#9d86552a;color:#f0d3a7}table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0 15px;table-layout:fixed}
+td small{display:block}.compare .box h3{font-size:16px}.compare .row{font-size:14px}.compare select{width:100%;font-size:18px;margin-bottom:9px}.compare h3{margin-top:6px}
+#results>.muted{padding:12px 4px}.meta:empty{display:none}
+@media(min-width:1100px){aside{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto;scrollbar-width:thin}}
+@media(max-width:1100px){.shell{padding:12px}header{padding:0 12px;gap:8px}.brand .seal{display:none}nav button{min-width:72px;font-size:17px;padding:5px 8px}.opts{gap:6px}main{grid-template-columns:310px minmax(0,1fr);gap:10px}aside{padding:12px}.flag strong{font-size:14px}.flag small{font-size:12px}.body{padding:0 13px 12px}.columns{gap:8px}.box{padding:0 10px 6px}.box h3{margin:0 -10px 4px;padding-left:10px}.row,.row b{font-size:14px}.box h3 small{display:block;margin:1px 0}.row{flex-wrap:wrap;gap:4px}.hero{padding:15px}.ribbon .pill{margin-left:0}}
+@media(max-width:850px){header{flex-wrap:wrap;padding:10px 12px 0}nav{order:3;width:100%;height:46px}nav button{flex:1}.brand small{font-size:10px}.brand h1{font-size:22px}.opts select{min-width:0;font-size:14px;max-width:110px}.opts label{font-size:12px}
+main{grid-template-columns:1fr;margin-top:9px}aside{padding:10px 12px}.section{display:none}.flags{display:flex;overflow:auto;gap:2px;scrollbar-width:thin;margin:4px -6px 8px}.flag{flex:none;width:100px}.flag small{font-size:13px}.rel{display:inline-flex;margin:0 1% 0 0;width:49%;gap:4px;padding:2px 3px;font-size:14px}.rel img{height:30px;width:24px}.rel span{font-size:11px}.rel small{display:none}.hero{min-height:125px}.hero h2{font-size:29px}.hero button{top:11px;right:10px;padding:3px 7px}.hero p{font-size:15px}.meta{gap:8px 12px}.ribbon{gap:4px 9px}.ribbon b{font-size:17px}.gate{font-size:14px}.trait img{width:30px;height:30px}.body{padding:0 12px 12px}.feature{padding:12px 6px}.shell{padding:6px}.box h3 small{display:inline;margin-left:6px}.flags::-webkit-scrollbar{height:4px}.row,.row b{font-size:15px}.row{padding:5px 0}td,th{font-size:13px;padding:5px}.brand h1{letter-spacing:2px}.compare .row b{white-space:normal}.compare .box{padding:0 6px 4px}.compare .box h3{margin:0 -6px 4px}.compare select{font-size:15px;padding:5px}.compare .meta{font-size:13px}.opts label select{max-width:100px}}
+@media(max-width:620px){.body>.columns,.feature>.columns{grid-template-columns:1fr}.flag{width:95px}.compare .row{display:block}.compare .row b{display:block}.compare h3 small{display:none}.compare h3{font-size:16px}.rel span{white-space:nowrap}.ribbon{font-size:14px}.row b{font-size:16px}.box h3{font-size:18px}.compare .trait{gap:2px}.hero small{font-size:12px}}
+@media(max-width:374px){.opts select{width:85px}.rel span{display:none}.flag{width:86px}.hero h2{font-size:24px}.rel{font-size:13px}}
+
+aside,article,main,.compare>div{min-width:0}
+.hero{background-position:center,center,center 32%}
+.hero p{width:80%;text-shadow:0 1px 3px #000,0 1px 5px #000,0 1px 8px #000}
+.hero small{text-shadow:0 1px 3px black}
+.box .feature{margin:12px 0 0;padding:10px 0 0;background:transparent}.feature .big{font-size:20px}
+.flag[aria-pressed=true] .cloth:after{opacity:.35}.flag small.bad{color:var(--bad)}
+.toolbar{margin:10px 0}
+@media(max-width:850px){main{grid-template-columns:minmax(0,1fr)}.flags .flag{width:99px}.flags{scrollbar-color:#ad9267 #111a20}.hero p{width:95%}.hero{background-position: center,center,60% center}.rel{white-space:nowrap}.flags{gap:1px}.flag small{font-size:12px}}
+@media(max-width:620px){.hero small{display:block;width:calc(100% - 85px)}.ribbon .pill{font-size:13px}.flags .flag{width:94px}.find input{font-size:16px}.flag strong{font-size:14px}.hero p{font-size:14px}.meta .trait{font-size:14px}}
+
+
+.related{font-size:15px;color:#c7ced0;padding:9px 0 14px}.related b{color:var(--amber)}
+.hero{background-position:center,center,center 18%}
+@media(max-width:850px){.flags:after{content:"";min-width:5px}.hero{background-position:center,center,center 24%}}
+@media(max-width:560px){.flags .flag{width:clamp(89px,25vw,109px)}.find{position:relative}.flags{scroll-snap-type:x proximity}.flag{scroll-snap-align:start}}
+
+
+.body>.columns.compare{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.compare .box h3{margin-top:0}
+.compare h3 strong{padding-left:12px;font-size:15px;color:#ded7c7}
+.compare .trait{font-size:14px}.compare .meta{display:block}
+@media(max-width:620px){
+.compare h3 strong{display:block;font-size:14px;padding-left:0}
+.compare .row b{font-size:15px}.compare .row{line-height:1.48;font-size:14px}
+.compare .trait{flex-wrap:wrap;gap:3px}.compare .trait b{display:block;width:100%}
+.compare .trait button{font-size:13px}.compare .box h3{font-size:16px}
+.compare .piety{margin-left:0}.compare>div>p{font-size:14px}
+.compare .trait img{width:24px;height:24px}
+.compare .meta{padding:0}
+.compare>div{overflow-wrap:anywhere}
+}
+</style>
+<body><div class="shell">
+<header><div class="brand"><div class="seal">✥</div><div><small>十字军之王 Ⅲ</small><h1>信条图鉴</h1></div></div>
+<nav><button data-page="read">图鉴</button><button data-page="compare">信条对比</button><button data-page="calc">改信试算</button></nav>
+<div class="opts"><label>宗教<select id="faith"></select></label><label>礼仪用语<select id="lang"><option value="base">通用</option><option value="latin">拉丁语</option><option value="greek">希腊语</option></select></label></div></header>
+<main><aside>
+<div class="section"><i></i>信条目录<i></i></div>
+<div class="find"><input type="search" placeholder="查名称、效果或特质" aria-label="搜索信条" id="search"><button id="filterBtn" aria-expanded="false">筛选 ▾</button></div>
+<div id="filters" hidden></div>
+<div id="results"></div>
+</aside>
+<article id="content" aria-live="polite"></article></main>
+<footer><span>CK3　·　Build 27144411</span><span>原版脚本与简体中文文本　 / 　离线试算</span><button id="reset">重置全部</button></footer>
+</div><div id="tip" role="tooltip" hidden></div>
+<script>const D={"build":"27144411","keys":["pacifism","communal_identity","mendicant_preachers","anachoresis","armed_pilgrimages","esotericism","ora_et_labora"],"groups":["encouraged","accepted","absent","forbidden"],"traits":{"calm":"冷静","wrathful":"暴怒","trusting":"轻信他人","loyal":"忠信","disloyal":"奸猾","humble":"谦卑","arrogant":"傲慢","shy":"害羞","reclusive":"蛰居","gregarious":"合群","brave":"勇敢","zealous":"狂热","craven":"怯懦","lifestyle_mystic":"神秘主义者","patient":"耐心","cynical":"愤世嫉俗","diligent":"勤勉","lazy":"懒惰","temperate":"节制","devoted":"誓愿者","gluttonous":"暴食"},"items":{"pacifism":{"key":"tenet_pacifism","name":"和平主义","source":["common/religion/tenet_types/00_tenet_types.txt",1492],"aliases":{},"desc":"暴力是一种可憎的行为，只会导致苦难、痛苦和悔恨。我们致力于尽可能地避免暴力，就能为信徒创建更强大更安全的社会。在和平的秩序下，和平主义的伯爵领会得到繁荣发展。","character_modifier":{"ai_war_chance":-0.25,"ai_war_cooldown":5.0,"trade_competitiveness_mult":0.03,"trade_good_textiles_sell_price_mult":0.0075},"county_modifier":{"prosperity_growth_factor":0.2,"popular_opinion_add":10.0},"personal_tenet_modifier":{"domain_limit":1.0},"clergy_modifier":{},"special_parameters":{"pacifist":10.0,"piety_from_long_peace":1.0},"parameters":["holy_wars_forbidden","pacifist"],"personal_tenet_parameters":["tenet_pacifism_no_offensive_war"],"virtues":["calm"],"sins":["wrathful"],"rates":{"christianity":500.0,"taoism":500.0,"islam":1500.0,"base":1000.0},"steps":[],"religions":["buddhism","hinduism","jainism"],"exclude":true,"dlc":false,"conflicts":["人祭","武装朝圣","恐怖节庆"],"noPilgrimage":false},"communal_identity":{"key":"tenet_communal_identity","name":"团体身份","source":["common/religion/tenet_types/00_tenet_types.txt",573],"aliases":{"latin":"天主子民","greek":"上帝子民","chosen_people":"特选子民"},"desc":"我们的信仰和文化相互交织。这一状态强化了我们共同体的纽带，但也更容易排外。","character_modifier":{"same_culture_opinion":10.0,"same_faith_different_rite_opinion":-20.0,"same_faith_different_rite_popular_opinion_add":-10.0,"trade_competitiveness_mult":0.03,"trade_expertise_decline_mult":-0.15},"county_modifier":{"prosperity_growth_factor":0.1},"personal_tenet_modifier":{"trade_competitiveness_add":3.0},"clergy_modifier":{},"special_parameters":{},"parameters":["same_culture_conversion_bonus_active","same_faith_promote_culture_bonus_active","other_culture_conversion_penalty_active","sanctify_artifacts_communal"],"personal_tenet_parameters":["tenet_communal_identity_free_council_sway","tenet_communal_identity_sway_piety","tenet_communal_identity_language_devotion","tenet_communal_identity_language_reward"],"virtues":["trusting","loyal"],"sins":["disloyal"],"rates":{"buddhism":1000.0,"jainism":1000.0,"base":500.0},"steps":[],"religions":[],"exclude":false,"dlc":false,"conflicts":[],"noPilgrimage":false},"mendicant_preachers":{"key":"tenet_mendicant_preachers","name":"托钵宣道","source":["common/religion/tenet_types/00_tenet_types.txt",1321],"aliases":{"latin":"平安美善","greek":"托钵宣道者"},"desc":"我们的传教士除所穿的衣服外身无长物，前往远方各地。他们依靠当地人的慷慨生活，并分享正信的知识作为回报。","character_modifier":{"monthly_control_change_when_below_baseline_mult":0.1,"character_travel_speed_mult":0.2,"trade_route_length_add":2.0},"county_modifier":{},"personal_tenet_modifier":{"trade_category_books_xp_gain_mult":0.2,"trade_category_comforts_xp_gain_mult":0.2,"trade_category_comforts_sell_price_mult":0.015,"trade_route_length_add":1.0},"clergy_modifier":{},"special_parameters":{},"parameters":["mendicant_preachers_conversion_active","pilgrimage_decision_active","unlock_voluntary_laampdom_faith","sanctify_artifacts_humble","mendicant_alms","mendicant_seasoned_traveler_trade_capacity"],"personal_tenet_parameters":["tenet_mendicant_preachers_conversion_fulfillment","tenet_mendicant_preachers_sway_acceptance","tenet_mendicant_preachers_activity_guest_conversion","tenet_mendicant_preachers_local_conversion","tenet_mendicant_preachers_proselytize_travel_option","unlock_voluntary_laampdom_faith"],"virtues":["humble"],"sins":["arrogant"],"rates":{"christianity":500.0,"dualism":500.0,"buddhism":500.0,"jainism":500.0,"hinduism":1500.0,"zoroastrianism":1500.0,"pagan":1500.0,"base":1000.0},"steps":[],"religions":[],"exclude":false,"dlc":false,"conflicts":["享乐主义"],"noPilgrimage":false},"anachoresis":{"key":"tenet_anachoresis","name":"隐修","source":["common/religion/tenet_types/00_pam_tenets.txt",2501],"aliases":{"latin":"隐修","greek":"隐修"},"desc":"信友通过退离世俗、遁入旷野，藉着独居祈祷和克己修练，能获得心灵的洁净，克制偏情，并亲近天主。","character_modifier":{"stress_loss_per_piety_level":0.05,"character_travel_speed_mult":0.1},"county_modifier":{},"personal_tenet_modifier":{"character_spiritual_fulfillment_gain_mult":0.1},"clergy_modifier":{},"special_parameters":{},"parameters":["meditation_mechanics_active"],"personal_tenet_parameters":["tenet_anachoresis_mystic_trait","meditation_mechanics_active","tenet_anachoresis_meditation_bonus","tenet_anachoresis_always_cave_hermit"],"virtues":["shy","reclusive"],"sins":["gregarious"],"rates":{"base":1000.0},"steps":[],"religions":["christianity"],"exclude":false,"dlc":true,"conflicts":["静修","克修","苦修"],"noPilgrimage":false},"armed_pilgrimages":{"key":"tenet_armed_pilgrimages","name":"武装朝圣","source":["common/religion/tenet_types/00_tenet_types.txt",335],"aliases":{"latin":"武装朝圣","greek":"武装朝圣"},"desc":"我们的朝圣者穿越世界拜访我们神圣的圣地——我们愿拿起刀剑保卫他们旅途平安、免受伤害","character_modifier":{"accolade_glory_gain_mult":0.1},"county_modifier":{},"personal_tenet_modifier":{"knight_limit":1.0,"monthly_piety_gain_per_knight_mult":0.01,"holy_order_hire_cost_mult":-0.1,"trade_competitiveness_per_knight_mult":0.005},"clergy_modifier":{},"special_parameters":{},"parameters":["cheaper_holy_wars_active","great_holy_wars_active","ghw_no_hof_conversion_buffs_active","pilgrimage_decision_active","sanctify_artifacts_weapons"],"personal_tenet_parameters":["leasing_to_military_order_give_spiritual_fulfillment_personal"],"virtues":["brave","zealous"],"sins":["craven"],"rates":{"christianity":500.0,"base":1000.0},"steps":[],"religions":["christianity","judaism"],"exclude":false,"dlc":false,"conflicts":["和平主义","不害"],"noPilgrimage":true},"esotericism":{"key":"tenet_esotericism","name":"秘传","source":["common/religion/tenet_types/00_tenet_types.txt",2175],"aliases":{},"desc":"神性的伟大奥秘超乎凡人的理解能力，但这不是无知的借口。奥秘的存在驱使我们寻求了解和领悟周遭世界。","character_modifier":{"trade_good_glass_sell_price_mult":0.0125},"county_modifier":{"trade_good_glass_production_mult":0.15},"personal_tenet_modifier":{"lifestyle_mystic_xp_gain_mult":0.5,"monthly_learning_lifestyle_xp_gain_mult":0.1,"trade_category_medicaments_xp_gain_mult":0.2,"trade_category_alum_xp_gain_mult":0.2,"trade_good_medicaments_sell_price_mult":0.02},"clergy_modifier":{},"special_parameters":{},"parameters":["tenet_esotericism_mystic_education","tenet_esotericism_eccentric_education","tenet_esotericism_eccentric_bonuses","sanctify_artifacts_occult","pilgrimage_decision_active"],"personal_tenet_parameters":["tenet_esotericism_seek_spiritual_mysteries"],"virtues":["lifestyle_mystic","patient"],"sins":["cynical"],"rates":{"christianity":1500.0,"hinduism":500.0,"jainism":500.0,"zoroastrianism":500.0,"pagan":500.0,"base":1000.0},"steps":[],"religions":[],"exclude":false,"dlc":false,"conflicts":[],"noPilgrimage":false},"ora_et_labora":{"key":"tenet_ora_et_labora","name":"劳作即祈祷","source":["common/religion/tenet_types/00_pam_tenets.txt",361],"aliases":{"latin":"祈祷与工作","greek":"不眠者"},"desc":"祈祷即是工作，工作即是祈祷。闲散是灵魂的仇敌，于思于行，人都当勤勉。","character_modifier":{"trade_good_beer_sell_price_mult":0.015,"trade_good_cheese_sell_price_mult":0.01},"county_modifier":{"prosperity_growth_factor":0.2,"build_speed":-0.2,"trade_good_beer_production_mult":0.15,"trade_good_cheese_production_mult":0.15},"personal_tenet_modifier":{"trade_category_alcohol_xp_gain_mult":0.2,"trade_category_books_xp_gain_mult":0.2,"trade_good_books_paper_sell_price_mult":0.02,"trade_category_alcohol_production_mult":0.1},"clergy_modifier":{},"special_parameters":{},"parameters":["inspections_unlocked_and_costs_piety","tenet_ora_et_labora_religious_community_building_slot"],"personal_tenet_parameters":["tenet_ora_et_labora_gardener_trait","tenet_ora_et_labora_diligent_work_decision"],"virtues":["diligent"],"sins":["lazy"],"rates":{"base":500.0},"steps":[],"religions":["christianity"],"exclude":false,"dlc":true,"conflicts":[],"noPilgrimage":false},"encouraged":{"key":"doctrine_monasticism_encouraged","name":"鼓励","source":["common/religion/doctrine_types/20_doctrines.txt",2253],"aliases":{},"desc":"美食佳酿的欢愉只会让我们疏于侍奉神明。将我们自己隔绝在偏远的隐修院中，是避免这些诱惑的最佳方式。","character_modifier":{},"county_modifier":{},"personal_tenet_modifier":{},"clergy_modifier":{"popular_opinion_add_even_if_baron":5.0},"special_parameters":{},"parameters":["take_vows_active"],"personal_tenet_parameters":[],"virtues":["temperate","devoted"],"sins":["gluttonous"],"rates":{"christianity":500.0,"dualism":500.0,"buddhism":500.0,"jainism":500.0,"zoroastrianism":1500.0,"pagan":1500.0,"base":1000.0},"steps":["accepted","absent","forbidden"],"religions":[],"exclude":false,"dlc":false,"conflicts":["享乐主义"],"noPilgrimage":false},"accepted":{"key":"doctrine_monasticism_accepted","name":"接纳","source":["common/religion/doctrine_types/20_doctrines.txt",2385],"aliases":{},"desc":"隐修生活得到允许，却并非该信仰的核心。虔信者可立下修行誓愿、遁居修道院所，但是该信仰传统上并不推崇隐修，亦不将其视作理想的修行道路。","character_modifier":{},"county_modifier":{},"personal_tenet_modifier":{},"clergy_modifier":{"popular_opinion_add_even_if_baron":3.0},"special_parameters":{},"parameters":["take_vows_active"],"personal_tenet_parameters":[],"virtues":["temperate"],"sins":["gluttonous"],"rates":{"base":400.0},"steps":["absent","forbidden"],"religions":[],"exclude":false,"dlc":false,"conflicts":["享乐主义"],"noPilgrimage":false},"absent":{"key":"doctrine_monasticism_absent","name":"不存在","source":["common/religion/doctrine_types/20_doctrines.txt",2434],"aliases":{},"desc":"该信仰从未建立过隐修制度。信众皆于俗世之中践行信仰、修持身心，不存在制度化的遁世修行方式，也没有规范的终身誓愿体系。","character_modifier":{},"county_modifier":{},"personal_tenet_modifier":{},"clergy_modifier":{},"special_parameters":{},"parameters":[],"personal_tenet_parameters":[],"virtues":[],"sins":[],"rates":{"base":400.0},"steps":["encouraged","accepted","forbidden"],"religions":[],"exclude":false,"dlc":false,"conflicts":["隐修"],"noPilgrimage":false},"forbidden":{"key":"doctrine_monasticism_forbidden","name":"禁止","source":["common/religion/doctrine_types/20_doctrines.txt",2467],"aliases":{},"desc":"该信仰明确拒绝隐修生活，严格禁止信众立下隐修誓愿。在该信仰的戒律中，持有隐修特质的角色将被视为有罪。","character_modifier":{},"county_modifier":{},"personal_tenet_modifier":{},"clergy_modifier":{},"special_parameters":{},"parameters":["devoted_trait_criminal","cannot_take_the_vows"],"personal_tenet_parameters":[],"virtues":[],"sins":["devoted"],"rates":{"base":400.0},"steps":["encouraged","accepted"],"religions":[],"exclude":false,"dlc":false,"conflicts":["隐修"],"noPilgrimage":false}},"links":{"gui/window_faith.gui":2361,"gui/window_rite_creation.gui":197,"common/character_interactions/00_religious_interactions.txt":9650,"common/scripted_triggers/10_tgp_triggers.txt":997,"common/scripted_triggers/pam_scripted_triggers.txt":1053,"common/decisions/10_religious_decisions.txt":2655,"common/script_values/99_court_chaplain_values.txt":2037,"common/buildings/regular_primary_buildings.txt":5736,"common/buildings/regular_district_buildings/00_entertainment_district_buildings.txt":69,"common/traits/00_traits.txt":4660,"events/education_and_childhood/coming_of_age_events.txt":350,"events/religion_events/religious_decision_events.txt":2071,"events/scheme_events/learn_language_scheme/learn_language_outcome_events.txt":74,"events/scheme_events/sway_scheme/sway_outcome_events.txt":61,"common/scripted_effects/pam_effects.txt":1447,"events/dlc/pam/pam_tenet_events.txt":317,"common/decisions/00_trait_decisions.txt":153},"nums":{"faith_tenet_cost_low":500.0,"faith_tenet_cost_mid":1000.0,"faith_tenet_cost_high":1500.0,"faith_doctrine_cost_mid":400.0,"faith_unchanged_doctrine_cost_mult":0.5,"faith_changed_doctrine_cost_mult_two_step":1.5,"medium_piety_value":100.0,"major_piety_value":250.0,"miniscule_piety_value":25.0,"minor_spiritual_fulfillment_value":3.0,"medium_spiritual_fulfillment_value":5.0,"basic_resource_need":10.0,"site":0.25,"communal_identity_bonus":50,"communal_identity_resistance":-50,"mendicant_preachers_bonus":33,"alms":0.01},"prob":[5,10,20,30,30],"monastic":"隐修制度"},A={"pacifism":"@art-430@","calm":"@art-431@","wrathful":"@art-432@","communal_identity":"@art-433@","trusting":"@art-434@","loyal":"@art-435@","disloyal":"@art-436@","mendicant_preachers":"@art-437@","humble":"@art-438@","arrogant":"@art-439@","anachoresis":"@art-440@","shy":"@art-441@","reclusive":"@art-442@","gregarious":"@art-443@","armed_pilgrimages":"@art-444@","brave":"@art-445@","zealous":"@art-446@","craven":"@art-447@","esotericism":"@art-448@","lifestyle_mystic":"@art-449@","patient":"@art-450@","cynical":"@art-451@","ora_et_labora":"@art-452@","diligent":"@art-453@","lazy":"@art-454@","temperate":"@art-455@","devoted":"@art-456@","gluttonous":"@art-457@","bg":"@art-320@","neutral":"@art-321@","core":"@art-322@","glow":"@art-323@","monastic":"@art-458@","piety":"@art-324@","crest":"@art-325@","banner":"@art-326@","virtue":"@art-327@","sin":"@art-328@","art0":"@art-329@","art1":"@art-330@","art2":"@art-331@","art3":"@art-332@","art4":"@art-333@"};
+'use strict';
+const $=id=>document.getElementById(id),{items:I,keys:K,groups:G,nums:N}=D,[P,C,M,H,W,E,L]=K,ALL=[...K,'monastic'];
+for(const k of ['neutral','core','glow','bg','banner','art0','art1','art2','art3','art4'])document.documentElement.style.setProperty('--'+k,'url('+A[k]+')');
+const faiths={christianity:'基督教',judaism:'犹太教',islam:'伊斯兰教',taoism:'道教',hinduism:'印度教',buddhism:'佛教',jainism:'耆那教',dualism:'二元教',zoroastrianism:'祆教',pagan:'原始宗教教义',base:'其他宗教'};
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const opt=(obj,val)=>Object.entries(obj).map(([k,n])=>`<option value="${k}" ${String(val)===k?'selected':''}>${esc(n)}</option>`).join('');
+const range=(a,b,u='')=>Object.fromEntries(Array.from({length:b-a+1},(_,j)=>[j+a,j+a+u]));
+const defaults=()=>({page:'read',id:P,faith:'christianity',lang:'base',dlc:true,group:G[0],prev:'none',keep:false,filters:[],all:true,only:false,open:false,other:[],left:C,right:M,same:true,council:true,liege:true,preach:true,level:1,amount:1,child:3,tutor:3,coach:true,adult:true,room:true,vow:true,court:true,knight:5,head:true,sites:1,peace:true,away:true,devotion:3,status:'core'});
+let s=defaults();
+const tags={ [P]:['和平','发展','战争','虔诚','贸易'],[C]:['改信','文化','发展','贸易','虔诚'],[M]:['改信','旅行','贸易','互动','虔诚'],[W]:['战争','虔诚','改信','贸易'],[H]:['旅行','决议','虔诚','压力'],[E]:['教育','决议','贸易','虔诚'],[L]:['发展','贸易','决议'],monastic:['互动','修会']};
+const hint=['个人直辖 +1','同文化改信','改信 +33%','避世冥想','圣战花费 −20%','学识教育','宗教社区 +1 槽'];
+const intro=['礼仪禁止圣战。个人采纳后，直辖上限提高，但无法发动进攻战争。','传教先看文化。与领主同文化时改信更快，异文化时可能更慢。','改信不分文化，旅行更快。酒馆街巷还可用舒适品换取虔诚。','遁世冥想，离开首府可得额外虔诚。另需留意隐修制度教义。','降低圣战花费。有没有信仰领袖，决定了你能获得哪种额外帮助。','学识教育可能培养出神秘主义者。个人采纳后可钻研灵性奥秘。','让宗教社区多一个建筑槽，并加快伯爵领的建造。'];
+const name=k=>k==='monastic'?D.monastic:I[k].aliases[s.faith==='judaism'?'chosen_people':s.dlc&&s.faith==='christianity'?s.lang:'base']||I[k].name;
+const item=k=>I[k==='monastic'?s.group:k], price=(k,f=s.faith)=>item(k).rates[f]??item(k).rates.base;
+const signed=(n,pct=false)=>(n>0?'+':n<0?'−':'')+(+Math.abs(n).toFixed(3))+(pct?'%':'');
+const style=v=>v.startsWith('−')||v.startsWith('禁止')?'bad':v.startsWith('+')?'good':'gold';
+const row=(label,val,sub='',color=style(String(val)))=>`<div class="row"><span>${label}${sub?'<em>'+sub+'</em>':''}</span><b class="${color}">${val}</b></div>`;
+const check=(key,label)=>`<label><input type="checkbox" data-field="${key}" ${s[key]?'checked':''}> ${label}</label>`;
+const sel=(key,obj,label='')=>`<label>${label}<select data-field="${key}" aria-label="${label||key}">${opt(obj,s[key])}</select></label>`;
+const btn=(key,val,label,active=false)=>`<button data-action="${key}" data-val="${esc(val)}" aria-pressed="${active}">${label}</button>`;
+const go=(k,label=name(k))=>`<button class="link" data-id="${k}">${label} ›</button>`;
+const coin=v=>`<img class="piety" src="${A.piety}" alt=""> <b class="gold">${v.toLocaleString('en-US')}</b> 虔诚`;
+function reasons(k){
+ let d=item(k),r=[];
+ if(d.dlc&&!s.dlc)r.push('需启用 By God Alone');
+ if(d.religions.length&&d.religions.includes(s.faith)===d.exclude)r.push(d.exclude?faiths[s.faith]+'不可选择':'仅限'+d.religions.map(f=>faiths[f]).join('、'));
+ if(k===H&&['absent','forbidden'].includes(s.group))r.push('隐修制度为「'+I[s.group].name+'」');
+ const clashes=d.conflicts.filter(x=>s.other.includes(x));if(clashes.length)r.push('与'+clashes.join('、')+'互斥');
+ if(d.noPilgrimage&&s.other.includes('禁止朝圣'))r.push('教义禁止朝圣');
+ return r;
+}
+function effects(k){
+ const d=I[k],a=d.character_modifier,b=d.county_modifier,p=d.personal_tenet_modifier,t=d.special_parameters;
+ const pc=(v)=>signed(v*100,true),num=v=>signed(v),r=row;
+ switch(k){
+ case P:return [[r('发动圣战','禁止'),r('伯爵领繁荣增长',pc(b.prosperity_growth_factor)),r('民众好感',num(b.popular_opinion_add)),r('每月虔诚',num(t.piety_from_long_peace),'统治者连续和平至少 2 年'),r('和平主义者好感',num(t.pacifist)),r('贸易竞争力',pc(a.trade_competitiveness_mult)),r('纺织品售价',pc(a.trade_good_textiles_sell_price_mult))],
+ [r('直辖上限',num(p.domain_limit)),r('发动进攻战争','禁止'),'<p class="explain">礼仪的圣战限制与个人的进攻战争限制分开判定。仅有礼仪信条时，不获得这 1 点直辖上限。</p>']];
+ case C:return [[r('同文化伯爵领改信',signed(N.communal_identity_bonus,true)),r('异文化伯爵领改信',signed(N.communal_identity_resistance,true),'领主和教士礼仪都触发时'),r('同信仰伯爵领推广文化','+50%'),r('同文化角色对你好感',num(a.same_culture_opinion)),r('同信仰、不同礼仪的角色好感',num(a.same_faith_different_rite_opinion)),r('同信仰、不同礼仪的民众好感',num(a.same_faith_different_rite_popular_opinion_add)),r('伯爵领繁荣增长',pc(b.prosperity_growth_factor)),r('贸易竞争力',pc(a.trade_competitiveness_mult)),r('贸易专长衰减',pc(a.trade_expertise_decline_mult),'','good')],
+ [r('贸易竞争力',num(p.trade_competitiveness_add),'固定值'),r('拉拢同礼仪角色成功','+25 虔诚'),r('向同礼仪角色学习语言','+20%','计谋成功率'),r('学会同礼仪角色的语言','+250 虔诚'),r('同时获得灵性满足','+5','可玩角色'),r('大公会议拉拢派系','免威望')]];
+ case M:return [[r('伯爵领改信',signed(N.mendicant_preachers_bonus,true),'教士礼仪生效，不限文化'),r('旅行速度',pc(a.character_travel_speed_mult)),r('贸易路线长度',num(a.trade_route_length_add)),r('低于基准时每月控制力变化',pc(a.monthly_control_change_when_below_baseline_mult)),r('酒馆街巷 · 每份舒适品','+0.01 虔诚/月','每份 10 单位'),r('成功朝圣','额外增益')],
+ [r('使角色改信','+3 灵性满足','对应改信效果触发时'),r('当地统治者互动','尝试改信'),r('旅行选项','向当地人传教','无需对应技能'),r('书籍类、舒适品类经验',pc(p.trade_category_books_xp_gain_mult)),r('舒适品类售价',pc(p.trade_category_comforts_sell_price_mult)),r('贸易路线长度',num(p.trade_route_length_add))]];
+ case H:return [[r('压力损失',pc(a.stress_loss_per_piety_level),'每级奉献等级'),r('旅行速度',pc(a.character_travel_speed_mult)),r('冥想机制','启用')],
+ [r('获得特质','神秘主义者'),r('灵性满足增益',pc(p.character_spiritual_fulfillment_gain_mult)),r('宫廷职位','花园隐士'),r('离开首府避世冥想','+250 虔诚'),r('同时获得灵性满足','+5')]];
+ case W:return [[r('圣战虔诚花费','−20%','','good'),r('勋号荣誉值增益',pc(a.accolade_glory_gain_mult)),r('有信仰领袖','可发起大圣战','由信仰领袖发起，另需满足战争条件'),r('无信仰领袖','改信增益','按控制的圣地数计算'),r('成功朝圣','额外增益')],
+ [r('骑士上限',num(p.knight_limit)),r('每名骑士 · 每月虔诚增益',pc(p.monthly_piety_gain_per_knight_mult)),r('每名骑士 · 贸易竞争力',pc(p.trade_competitiveness_per_knight_mult)),r('雇佣骑士团花费',pc(p.holy_order_hire_cost_mult),'','good'),r('租借地产给骑士团','额外灵性满足')]];
+ case E:return [[r('学识教育 · 成年判定','5% 至 30%','获得神秘主义者的首次机会'),r('古怪角色 · 每月虔诚','+10%'),r('古怪角色 · 同信仰好感','+10'),r('古怪角色 · 压力增加','−25%','','good'),r('玻璃售价',pc(a.trade_good_glass_sell_price_mult)),r('伯爵领玻璃产量',pc(b.trade_good_glass_production_mult))],
+ [r('解锁决议','钻研灵性奥秘','健康、可行动的成年人，100 虔诚，冷却 5 年'),r('神秘主义者经验',pc(p.lifestyle_mystic_xp_gain_mult)),r('每月学识生活方式经验',pc(p.monthly_learning_lifestyle_xp_gain_mult)),r('药物类、明矾类经验',pc(p.trade_category_medicaments_xp_gain_mult)),r('药物售价',pc(p.trade_good_medicaments_sell_price_mult))]];
+ case L:return [[r('宗教社区建筑槽','+1'),r('伯爵领繁荣增长',pc(b.prosperity_growth_factor)),r('建造时间',pc(b.build_speed),'','good'),r('啤酒、奶酪产量',pc(b.trade_good_beer_production_mult)),r('啤酒售价',pc(a.trade_good_beer_sell_price_mult)),r('奶酪售价',pc(a.trade_good_cheese_sell_price_mult)),r('视察活动','可用虔诚')],
+ [r('获得特质','园丁'),r('决议','开发首府'),r('酒精饮料类、书籍类经验',pc(p.trade_category_alcohol_xp_gain_mult)),r('书籍与纸张售价',pc(p.trade_good_books_paper_sell_price_mult)),r('酒精饮料类产量',pc(p.trade_category_alcohol_production_mult))]];
+ }}
+const notes=['原版还为 AI 设置战争意愿修正 −0.25 和战争冷却修正 +5。这两项作用于 AI，不计入玩家收益。','礼仪允许祝圣御座、挂毯和冠冕。角色对你的好感与伯爵领民众好感分别计算。','礼仪允许祝圣任意品质的碗、盘、瓮和书籍，取消卓越品质的通用资格。旅行者的老成者路线还会提高贸易容量。个人采纳后更易拉拢异信仰角色，活动中的异信仰宾客也可能改信。具备无地玩法时，可获得成为无地冒险者的资格。','礼仪和个人信条都能启用冥想机制。个人采纳后，离开首府时才触发额外奖励。','礼仪允许祝圣武器、铠甲和盾牌。信仰领袖缺位时的改信奖励按进度值加入，不和另外两项百分比直接相加。','成功朝圣可获额外增益，礼仪允许祝圣仙药、万灵药和贤者之石。钻研灵性奥秘会进入事件，结果取决于后续选择。','这条信条不要求启用隐修制度。宗教社区的额外槽位来自主建筑对礼仪参数的检查。'];
+function traits(k){
+ const d=item(k);
+ return '<div class="meta">'+['virtues','sins'].map((t,i)=>`<div class="trait"><b class="${i?'bad':'good'}">${i?'罪恶':'美德'}</b>${d[t].map(x=>`<button data-trait="${x}" title="反查${D.traits[x]}"><img src="${A[x]}" alt=""> ${D.traits[x]}</button>`).join('')||'无新增'}</div>`).join('')+'</div>';
+}
+function gate(k){
+ let d=item(k),r=reasons(k),base=price(k),factor=k==='monastic'?(s.prev===s.group?N.faith_unchanged_doctrine_cost_mult:d.steps.includes(s.prev)?N.faith_changed_doctrine_cost_mult_two_step:1):(s.keep?N.faith_unchanged_doctrine_cost_mult:1);
+ let con=[...d.conflicts];if(d.noPilgrimage)con.push('禁止朝圣');if(k===H)con.push('隐修制度为不存在或禁止');
+ return `<div class="ribbon"><span>${factor===1?'基础花费':'调整后花费'} ${coin(base*factor)}</span>${factor===1?'':`<small>${base} × ${factor}</small>`}${k==='monastic'?sel('prev',{none:'不设',...Object.fromEntries(G.map(x=>[x,name(x)]))},'原教义'):check('keep','保留原有信条')}<strong class="pill ${r.length?'bad':'good'}">${r.length?'条件不符':'符合所选条件'}</strong></div>
+ <div class="gate">${r.length?'<div class="bad">'+r.join(' · ')+'</div>':''}${d.dlc?'<b>需</b> By God Alone　':''}${d.religions.length?'<b>'+(d.exclude?'排除':'限')+'</b> '+d.religions.map(x=>faiths[x]).join('、')+'　':''}${con.length?'<b>互斥</b> '+con.join('、'):'无单独的信条互斥限制'}${k===H?'　'+go('monastic','切换教义'):''}</div>`;
+}
+function contexts(k){
+ const d=item(k),other=[...new Set([...[...K,...G].flatMap(x=>item(x).conflicts),'禁止朝圣','享乐主义'])];
+ return `<details id="context"><summary>宗教花费与冲突检查</summary><div class="flex">${check('dlc','启用 By God Alone')}${sel('group',Object.fromEntries(G.map(x=>[x,name(x)])),'隐修制度')}</div><small>假设已选以下信条或教义，可多选检查本条的冲突。</small><div class="pillbar">${[...new Set(other)].map(x=>btn('other',x,x,s.other.includes(x))).join('')}</div><p>按当前宗教和已选条件检查本条。以下为单条基础花费，保留原条目按 50% 计算，未计入整套改革的其他修正。</p>${[...new Set(Object.values(d.rates))].sort((a,b)=>a-b).map(v=>{let fs=Object.keys(faiths).filter(f=>price(k,f)===v&&(!d.religions.length||d.religions.includes(f)!==d.exclude));return fs.length?row(fs.map(f=>faiths[f]).join('、'),v+' 虔诚') :''}).join('')}</details>`;
+}
+function feature(k){
+ let body='',title='';
+ if(k===P){
+ title='和平多久才有虔诚？';
+ body=`<div class="switch">${btn('peace',0,'不足 2 年',!s.peace)}${btn('peace',1,'已满 2 年',s.peace)}　每月额外虔诚 <b class="big good">${s.peace?'+1':'0'}</b></div><p>从武装朝圣改为和平主义，会失去圣战花费减免。${go(W,'查看武装朝圣')}</p>`;
+ }else if(k===C||k===M){
+ title=k===C?'文化与改信':'酒馆街巷 · 舒适品供货';
+ if(k===C)body=`<div class="switch">${culture()} <b class="big ${s.same?'good':'bad'}">${signed(s.same?N.communal_identity_bonus:N.communal_identity_resistance,true)}</b></div><p>此处假设领主与教士的礼仪均有团体身份。切换到改信试算可分别更改两人的礼仪。</p>`;
+ else body=`<div class="flex">${sel('level',range(1,5,' 级'),'酒馆街巷')} ${sel('amount',range(0,s.level,' 份'),'满足')}<span>用货 <b>${s.amount*N.basic_resource_need}</b> 单位　每月虔诚 <b class="big good">${signed(s.amount*N.alms)}</b></span></div><p>每份 ${N.basic_resource_need} 单位，每月 +${N.alms} 虔诚。${s.level===1?'I 级原版未写重复次数，按 1 份试算。':'本级最多 '+s.level+' 份。'}满配 ${s.level*N.basic_resource_need} 单位，每月 ${signed(s.level*N.alms)} 虔诚。</p>`;
+ body+='<button data-page="calc">与'+name(k===C?M:C)+'一起试算 ›</button>';
+ }else if(k===H){
+ title='避世冥想 · 个人信条额外奖励';
+ body=`<div class="switch">${btn('away',0,'留在首府',!s.away)}${btn('away',1,'离开首府',s.away)} <b class="good">${s.away?'虔诚 +250　灵性满足 +5':'无离开首府奖励'}</b></div><p>想让廷臣发修道誓愿？这由教义决定。${go('monastic','查看隐修制度')}</p>`;
+ }else if(k===W){
+ title='骑士与圣地';
+ body=`<div class="flex">${sel('knight',range(0,100),'骑士人数')}<span>每月虔诚增益 <b class="good">${signed(s.knight,true)}</b>　贸易竞争力 <b class="good">${signed(s.knight*.5,true)}</b></span></div>
+ <div class="flex">${check('head','有信仰领袖')}${s.head?'由信仰领袖发动大圣战，无缺位改信奖励。':sel('sites',{...range(0,9),10:"10 处及以上"},'控制圣地')+'<b class="good">改信进度 '+signed(s.sites*N.site)+'</b>'}</div><small>仅列这条信条的贡献。每处圣地 +0.25，10 处封顶 +2.5。骑士人数为试算范围。</small>`;
+ }else if(k===E){
+ const a=D.prob[s.child-1],b=s.coach?D.prob[s.tutor-1]:0;
+ title='学识教育 · 成年时获得神秘主义者';
+ body=`<div class="flex">${sel('child',range(1,5,' 级'),'孩子教育等级')}${check('coach','导师礼仪也有秘传')}${s.coach?sel('tutor',range(1,5,' 级'),'导师学识教育'):''}</div>${row('首次成功率 '+a+'%'+(s.coach?'，失败后再判 '+b+'%':''),signed(a+(100-a)*b/100,true).replace('+',''),'孩子尚无神秘主义者时，两次机会至少成功一次的概率','good')}<p>另有古怪特质判定。人格特质未满，且没有古怪、多变或固执时，机会为 ${a}%。</p>`;
+ }else if(k===L){title='隐修与劳作';body='宗教社区多出的 1 个槽位归该区划使用。另见 '+go(H)+'　'+go('monastic')}
+ return `<div class="feature"><h3>${title}</h3>${body}</div>`;
+}
+const culture=()=>btn('same',1,'同文化',s.same)+btn('same',0,'异文化',!s.same);
+const hero=(title,sub,text,n,k)=>`<div class="hero" style="--art:var(--art${n})"><small>${sub}</small><h2>${title}</h2><p>${text}</p>${k&&k!=='monastic'?btn('add',k,'加入对比'):''}</div>`;
+const panel=(a,i)=>`<section class="box ${i?'personal':''}"><h3>${i?'个人信条<small>本人采纳时</small>':'礼仪信条<small>礼仪采用时</small>'}</h3>${a.join('')}</section>`;
+function doc(){
+ const d=item('monastic'),can=d.parameters.includes('take_vows_active');
+ return `<div class="switch">${G.map(x=>btn('group',x,name(x),x===s.group)).join('')}</div>${gate('monastic')}<div class="columns">${panel([row('要求发修道誓愿',can?'启用':'未启用','',can?'good':'bad'),row('神职人员 · 民众好感',signed(d.clergy_modifier.popular_opinion_add_even_if_baron||0)),row('誓愿者特质',s.group==='forbidden'?'犯罪':'本档不定罪','',s.group==='forbidden'?'bad':'gold')],0).replace('礼仪信条','教义效果')}<section class="box"><h3>与隐修信条的关系</h3><p class="explain">${can?'此档允许采用隐修信条，仍须符合宗教和扩展包要求。':'此档与隐修信条互斥。切换到鼓励或接纳，解除这一限制。'}</p>${go(H,'查阅隐修信条')}</section></div>${traits('monastic')}
+ <div class="feature"><h3>要求发修道誓愿 · 互动显示条件</h3><div class="flex">${check('vow','有合格且未与你交战的隐修修会')}${check('court','目标是符合条件的廷臣')}</div>
+ <b class="${can&&s.vow&&s.court?'good':'bad'}">${[!can?'教义未启用发愿':'',!s.vow?'缺少可接收的修会':'',!s.court?'目标不符合条件':''].filter(Boolean).join('，')||'通过以上显示条件'}</b>
+ <p>目标须为你的廷臣，不能是你的学识内阁成员、誓愿者或修会成员。实际发送还要求目标至少 10 岁、可发宗教誓愿、不是你的共治者，并符合所选修会的性别要求。你不能有向神职人员承诺朝圣的修正。同一目标冷却 10 年，能显示不代表对方会接受。</p></div>`;
+}
+function read(k){
+ let d=item(k),idx=K.indexOf(k),mon=k==='monastic';
+ let al=[...new Set([d.name,...Object.values(d.aliases)])].filter(x=>x!==name(k));
+ let title=mon?'教义　/　隐修制度':(idx===6?'关联信条':'信条　/　'+tags[k][0])+(al.length?'　·　又名 '+al.join('、'):'');
+ let main=mon?doc():gate(k)+'<div class="columns">'+effects(k).map((a,i)=>panel(k===P&&i?[...a,feature(k)]:a,i)).join('')+'</div>'+traits(k)+(k===P?'':feature(k))+
+ `<div class="related"><b>关联机制</b>　${notes[idx]}</div><details id="personal"><summary>个人采纳时，信仰立场有什么影响？</summary><div class="flex">${sel('status',{core:'核心',permitted:'允许',forbidden:'禁止'},'信仰立场')}<b class="${s.status==='forbidden'?'bad':'good'}">${s.status==='forbidden'?'产生秘密':'获得灵性满足'}</b></div>由当前信仰对信条的立场决定，与创建礼仪时的选择限制分开判断。</details>`;
+ let links=Object.entries(D.links).filter((x,i)=>[0,1,...[[ ],[6,12,13],[6,8,14],[11],[6],[5,9,10,15],[7,16],[2,3,4]][mon?7:idx]].includes(i));
+ return hero(name(k),title,mon?'决定廷臣能否发修道誓愿。此项属于教义，不占用信条槽。':intro[idx],mon?3:[0,1,2,3,4,0,2][idx],k)+
+ `<div class="body">${main}${contexts(k)}
+ <details id="source"><summary>原版说明与脚本依据</summary><p>${esc(d.desc)}</p>
+ <small>游戏构建 ${D.build}。名称、图标和规则取自本机文件，文字按玩家视角整理。条件试算未接入存档。部分机制还取决于扩展包或其他触发条件。</small><p>${d.key}　·　${d.source.join('　行 ')}</p>
+ ${links.map(([x,n])=>x+'　行 '+n).join('<br>')}</details></div>`;
+}
+function calc(){
+ let a=s.council?(s.same?N.communal_identity_bonus:s.liege?N.communal_identity_resistance:0):0,b=s.preach?N.mendicant_preachers_bonus:0;
+ return hero('伯爵领改信','内阁任务　/　礼仪搭配','只计算团体身份与托钵宣道对基础进度的影响。',1)+
+ `<div class="body"><div class="flex">伯爵领与领主 ${culture()}</div>
+ <div class="feature"><h3>两项信条合计</h3>${row('相对基础改信进度',signed(a+b,true),'只应用下列修正后的进度为基础的 '+(100+a+b)+'%')}
+ ${row(name(C),signed(a,true),!s.council?'教士礼仪无此信条':s.same?'同文化，检查教士礼仪':s.liege?'异文化，领主与教士均满足':'异文化，但领主礼仪无此信条')}
+ ${row(name(M),signed(b,true),s.preach?'教士礼仪生效，不受文化差异影响':'教士礼仪无此信条')}</div>
+ <div class="box"><h3>教士礼仪</h3><div class="flex">${check('council','团体身份')}${check('preach','托钵宣道')}</div><h3>领主礼仪</h3><div class="flex">${check('liege','团体身份')}</div></div>
+ <p class="explain">文化比较看伯爵领和领主。同文化加成检查教士礼仪，异文化惩罚先看领主礼仪，再由教士礼仪决定数值。这里不包含教士学识、热情、圣地等其余修正。</p>
+ <div class="flex">${go(C)} ${go(M)} ${btn('pair','', '并排对比')}</div></div>`;
+}
+function compare(){
+ const side=k=>`<div>${sel(k===s.left?'left':'right',Object.fromEntries(K.map(x=>[x,name(x)])))}${coin(price(k))}<p class="${reasons(k).length?'bad':'good'}">${reasons(k).join('，')||'所选条件下可选'}</p></div>`;
+ let pair=[s.left,s.right];
+ return hero('信条对比','礼仪　/　个人','按当前宗教比较两条信条。花费以新选单条为准，互斥的信条仍可对照。',4)+
+ `<div class="body"><div class="toolbar">${pair.some(x=>I[x].conflicts.includes(I[pair.find(y=>y!==x)].name))?'<b class="bad">两条互斥，不可一起选用。</b>':''}${pair.includes(C)&&pair.includes(M)?'<button data-page="calc">查看改信试算 ›</button>':''}</div><div class="columns compare">${pair.map(side).join('')}${[0,1].map(i=>pair.map(k=>panel(effects(k)[i],i).replace(/<small>.*?<\/small>/, '<strong>'+name(k)+'</strong>')).join('')).join('')}${pair.map(k=>'<div>'+traits(k)+go(k,'查看详情')+'</div>').join('')}</div></div>`;
+}
+function matches(k){
+ let q=$('search').value.trim().toLowerCase(),i=K.indexOf(k),mon=k==='monastic',d=item(k);
+ let t=[name(k),d.name,...Object.values(d.aliases),...tags[k],d.desc,k,mon?'修会 廷臣 犯罪 要求发修道誓愿 神职人员 鼓励 接纳 不存在 禁止':intro[i]+notes[i]+feature(k).replace(/<[^>]+>/g,'')+effects(k).flat().join('').replace(/<[^>]+>/g,''),...(mon?G:[k]).flatMap(x=>[...I[x].virtues,...I[x].sins].map(y=>D.traits[y]))].join(' ').toLowerCase();
+ return (!q||q.split(/\s+/).every(x=>t.includes(x)))&&(!s.only||!reasons(k).length)&&(!s.filters.length||s.filters[s.all?'every':'some'](x=>tags[k].includes(x)));
+}
+function list(){
+ let keys=K.slice(0,6).filter(matches),rel=['monastic',L].filter(matches);
+ $('filterBtn').textContent='筛选'+(s.filters.length||s.only?' '+(s.filters.length+Number(s.only)):'')+(s.open?' ▴':' ▾');
+ $('filterBtn').setAttribute('aria-expanded',s.open);$('filters').hidden=!s.open;
+ $('filters').innerHTML=`<div class="pillbar">${[...new Set(Object.values(tags).flat())].map(t=>btn('tag',t,t,s.filters.includes(t))).join('')}</div><div class="flex">${check('all','同时满足')}${check('only','条件符合')}${btn('clear','','清除')}</div>`;
+ $('results').innerHTML=(keys.length?'<div class="flags">'+keys.map(k=>`<button class="flag" data-id="${k}" aria-label="${name(k)}" aria-pressed="${s.page==='read'&&s.id===k}"><span class="cloth"><img alt="" src="${A[k]}"><strong>${name(k)}</strong></span><small class="${reasons(k).length?'bad':''}">${reasons(k).length?'条件不符':hint[K.indexOf(k)]}</small></button>`).join('')+'</div>':'')+
+ (rel.length?'<div class="section"><i></i>相关条目<i></i></div>'+rel.map(k=>`<button class="rel" data-id="${k}" aria-pressed="${s.page==='read'&&s.id===k}"><img src="${A[k]}" alt="">${name(k)} <span>${k===L?'信条':'教义'} ›</span></button>`).join(''):'')+
+ (!keys.length&&!rel.length?'<div class="muted">没有匹配项。'+btn('clear','','清除筛选')+'</div>':'')+
+ ((s.filters.length||s.only||$('search').value)&&keys.length+rel.length?'<div class="muted">匹配 '+(keys.length+rel.length)+' 项　'+btn('clear','','显示所有')+'</div>':'');
+}
+function render(full=false){
+ const old=document.querySelector('.flags')?.scrollLeft||0;
+ let opened=full?[]:[...document.querySelectorAll('details[open]')].map(x=>x.id);
+ $('tip').hidden=true;
+ $('faith').innerHTML=opt(faiths,s.faith);$('lang').disabled=!s.dlc||s.faith!=='christianity';$('lang').value=$('lang').disabled?'base':s.lang;
+ document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',s.page===x.dataset.page));
+ list();
+ $('content').innerHTML=s.page==='read'?read(s.id):s.page==='calc'?calc():compare();
+ for(let id of opened)if($(id))$(id).open=true;
+ let flags=document.querySelector('.flags');if(flags){flags.scrollLeft=old;let sel=flags.querySelector('[aria-pressed=true]');if(sel&&sel.offsetLeft+sel.offsetWidth>flags.clientWidth+old)flags.scrollLeft=sel.offsetLeft-70;else if(sel&&sel.offsetLeft<old)flags.scrollLeft=sel.offsetLeft-15}
+ if(full&&scrollY>120)window.scrollTo(0,document.querySelector('main').offsetTop-6);
+}
+function navigate(k,p='read'){
+ s.id=k;s.page=p;
+ history.pushState({id:k,page:p},'', '#'+(p==='read'?k:p));render(true);
+}
+function toggle(arr,v){if(arr.includes(v))arr.splice(arr.indexOf(v),1);else arr.push(v)}
+function clear(){s.filters=[];s.only=false;$('search').value=''}
+document.addEventListener('click',e=>{
+ let el=e.target.closest('button');if(!el)return;
+ let {page,id,action,val,trait}=el.dataset;
+ if(page)return navigate(s.id,page);
+ if(id)return navigate(id);
+ if(trait){clear();$('search').value=D.traits[trait];list();document.querySelector('aside').scrollIntoView({block:'start'});return}
+ if(el.id==='filterBtn'){s.open=!s.open;list();return}
+ if(el.id==='reset'){s=defaults();clear();return navigate(P)}
+ switch(action){
+ case 'clear':clear();break;
+ case 'group':s.group=val;break;
+ case 'other':toggle(s.other,val);break;
+ case 'tag':toggle(s.filters,val);break;
+ case 'add':s.right=s.left===val?s.right:s.left;s.left=val;return navigate(s.id,'compare');
+ case 'pair':s.left=C;s.right=M;return navigate(s.id,'compare');
+ case 'peace':case 'away':case 'same':s[action]=!!+val;break;
+ default:return;
+ }
+ render();
+});
+$('search').oninput=()=>{list();$('tip').hidden=true};
+document.addEventListener('change',e=>{
+ let t=e.target,key=t.dataset.field||t.id;if(!(key in s))return;
+ let value=t.type==='checkbox'?t.checked:typeof s[key]==='number'?Number(t.value):t.value;
+ if(key==='left'&&s.right===value)s.right=s.left;else if(key==='right'&&s.left===value)s.left=s.right;
+ if(key==='level')s.amount=Math.min(s.amount,value);
+ s[key]=value;render();if(t.dataset.field)document.querySelector('[data-field="'+key+'"]')?.focus({preventScroll:true})
+});
+$('results').addEventListener('mouseover',e=>{
+ const el=e.target.closest('.flag');if(!el||!matchMedia('(hover:hover)').matches)return;
+ let k=el.dataset.id,r=el.getBoundingClientRect(),tip=$('tip');
+ tip.innerHTML=`<b>${name(k)}</b>　${coin(price(k))}<p>${intro[K.indexOf(k)]}</p><span class="bad">${reasons(k).join('，')}</span>`;
+ tip.hidden=false;tip.style.left=Math.min(r.right+5,innerWidth-tip.offsetWidth-10)+'px';tip.style.top=Math.max(8,Math.min(r.top,innerHeight-tip.offsetHeight-8))+'px';
+});
+$('results').addEventListener('mouseout',()=>{$('tip').hidden=true});
+window.addEventListener('scroll',()=>{$('tip').hidden=true},true);
+function route(){let k=location.hash.slice(1);s.page=['compare','calc'].includes(k)?k:'read';s.id=ALL.includes(k)?k:history.state?.id||P;render(true)}
+window.addEventListener('popstate',route);route();window.addEventListener('message',e=>{if(e.source===parent && e.data?.open){if(ALL.includes(e.data.open)){s.id=e.data.open;s.page='read'}else if(['calc','compare'].includes(e.data.open))s.page=e.data.open;render(true)}});
+
+</script></body></html>
