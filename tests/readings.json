@@ -1,0 +1,585 @@
+{
+ "tenet_communion": [
+  {
+   "tag": "建筑联动",
+   "visible": [
+    "建筑供货",
+    "单份",
+    "每份",
+    "上限",
+    "未写明重复次数"
+   ],
+   "expand": [
+    "宗教区 IV",
+    "宗教社区 IV",
+    "主保圣人圣所 V",
+    "禁酒",
+    "民众好感",
+    "10 单位",
+    "5 单位",
+    "葡萄酒"
+   ],
+   "hover": [],
+   "reject": []
+  },
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "酒精饮料类贸易专长增加",
+    "谷物类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "酒精饮料类经验获取",
+    "谷物类经验获取"
+   ]
+  }
+ ],
+ "tenet_pacifism": [
+  {
+   "tag": "长期和平",
+   "visible": [
+    "统治者连续和平满 730 天后",
+    "每月虔诚 +1",
+    "和平主义者之间好感 +10",
+    "直辖上限",
+    "进攻战争"
+   ],
+   "expand": [],
+   "hover": [
+    "统治者连续和平 ≥ 730 天",
+    "虔诚 +1／月",
+    "和平主义者之间好感",
+    "+10"
+   ],
+   "reject": [
+    "长期和平虔诚参数"
+   ]
+  }
+ ],
+ "tenet_aniconism": [
+  {
+   "tag": "建筑与地产",
+   "visible": [
+    "神殿建筑建造时间",
+    "神殿建筑建造花费",
+    "神殿地产建造时间",
+    "神殿地产建造花费"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tenet_cthonic_redoubts": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "基础金属类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "基础金属类经验获取"
+   ]
+  }
+ ],
+ "tenet_dulia": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "奢侈物品类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "奢侈物品类经验获取"
+   ]
+  }
+ ],
+ "tenet_transubstantiation": [
+  {
+   "tag": "建筑与地产",
+   "visible": [
+    "神殿建筑建造时间",
+    "神殿建筑建造花费",
+    "神殿地产建造时间",
+    "神殿地产建造花费"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tenet_ora_et_labora": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "酒精饮料类贸易专长增加",
+    "书籍类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "酒精饮料类经验获取",
+    "书籍类经验获取"
+   ]
+  }
+ ],
+ "tenet_simony": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "贵金属类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "贵金属类经验获取"
+   ]
+  }
+ ],
+ "tenet_miles_christi": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "驮兽类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "驮兽类经验获取"
+   ]
+  }
+ ],
+ "tenet_philanthropia": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "药物类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "药物类经验获取"
+   ]
+  }
+ ],
+ "tenet_scholasticism": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "书籍类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "书籍类经验获取"
+   ]
+  }
+ ],
+ "tenet_divine_liturgy": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "熏香类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "熏香类经验获取"
+   ]
+  }
+ ],
+ "tenet_holy_myron": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "舒适品类贸易专长增加",
+    "奢侈消费品类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "舒适品类经验获取",
+    "奢侈消费品类经验获取"
+   ]
+  }
+ ],
+ "tenet_khachkar": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "石料类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "石料类经验获取"
+   ]
+  }
+ ],
+ "tenet_alexandrian_catechism": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "书籍类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "书籍类经验获取"
+   ]
+  }
+ ],
+ "tenet_carnal_exaltation": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "奢侈物品类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "奢侈物品类经验获取"
+   ]
+  }
+ ],
+ "tenet_mendicant_preachers": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "书籍类贸易专长增加",
+    "舒适品类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "书籍类经验获取",
+    "舒适品类经验获取"
+   ]
+  }
+ ],
+ "tenet_pentarchy": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "染料类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "染料类经验获取"
+   ]
+  }
+ ],
+ "tenet_unrelenting_faith": [
+  {
+   "tag": "名称与主体",
+   "visible": [
+    "信仰敌对度优势"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tenet_esotericism": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "药物类贸易专长增加",
+    "明矾类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "药物类经验获取",
+    "明矾类经验获取"
+   ]
+  }
+ ],
+ "tenet_legalism": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "贵金属类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "贵金属类经验获取"
+   ]
+  }
+ ],
+ "tenet_religious_legal_pronouncements": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "书籍类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "书籍类经验获取"
+   ]
+  }
+ ],
+ "tenet_asceticism": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "纺织原料类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "纺织原料类经验获取"
+   ]
+  }
+ ],
+ "tenet_bhakti": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "珍宝类贸易专长增加",
+    "染料类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "珍宝类经验获取",
+    "染料类经验获取"
+   ]
+  }
+ ],
+ "tenet_dharmic_pacifism": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "珍宝类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "珍宝类经验获取"
+   ]
+  }
+ ],
+ "tenet_ritual_hospitality": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "奢侈消费品类贸易专长增加",
+    "盐类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "奢侈消费品类经验获取",
+    "盐类经验获取"
+   ]
+  }
+ ],
+ "tenet_ancestor_worship": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "熏香类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "熏香类经验获取"
+   ]
+  }
+ ],
+ "tenet_astrology": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "木工制品类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "木工制品类经验获取"
+   ]
+  }
+ ],
+ "tenet_hedonistic": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "舒适品类贸易专长增加",
+    "酒精饮料类贸易专长增加",
+    "奢侈消费品类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "舒适品类经验获取",
+    "酒精饮料类经验获取",
+    "奢侈消费品类经验获取"
+   ]
+  }
+ ],
+ "tenet_ritual_celebrations": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "酒精饮料类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "酒精饮料类经验获取"
+   ]
+  }
+ ],
+ "tenet_sacred_childbirth": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "药物类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "药物类经验获取"
+   ]
+  }
+ ],
+ "tenet_sun_worship": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "贵金属类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "贵金属类经验获取"
+   ]
+  }
+ ],
+ "tenet_warmonger": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "基础金属类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "基础金属类经验获取"
+   ]
+  }
+ ],
+ "tenet_gruesome_festivals": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "驮兽类贸易专长增加",
+    "肉类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "驮兽类经验获取",
+    "肉类经验获取"
+   ]
+  }
+ ],
+ "tenet_megaliths": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "石料类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "石料类经验获取"
+   ]
+  }
+ ],
+ "tenet_no_mind": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "舒适品类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "舒适品类经验获取"
+   ]
+  }
+ ],
+ "tenet_pursuit_of_knowledge": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "书籍类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "书籍类经验获取"
+   ]
+  }
+ ],
+ "tenet_benevolent_governance": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "谷物类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "谷物类经验获取"
+   ]
+  }
+ ],
+ "tenet_preservation": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "石料类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "石料类经验获取"
+   ]
+  },
+  {
+   "tag": "建筑与地产",
+   "visible": [
+    "神殿建筑建造花费",
+    "神殿地产建造时间"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": []
+  }
+ ],
+ "tenet_takamin": [
+  {
+   "tag": "贸易专长",
+   "visible": [
+    "衣物类贸易专长增加",
+    "肉类贸易专长增加"
+   ],
+   "expand": [],
+   "hover": [],
+   "reject": [
+    "衣物类经验获取",
+    "肉类经验获取"
+   ]
+  }
+ ]
+}
