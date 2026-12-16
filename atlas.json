@@ -1,14 +1,14 @@
 {
- "file": "CK3-Faith-Atlas.html",
- "version": "v0.1.1",
- "game_build": 27144411,
- "collections": {
-  "R": 49,
-  "F": 104,
-  "L": 152,
-  "T": 97,
-  "D": 142
- },
- "has_special_view": true,
- "full_file": "CK3-Faith-Atlas-full.html"
+  "file": "CK3-Faith-Atlas.html",
+  "version": "v0.1.2",
+  "game_build": 27406151,
+  "collections": {
+    "R": 49,
+    "F": 104,
+    "L": 152,
+    "T": 97,
+    "D": 142
+  },
+  "has_special_view": true,
+  "full_file": "CK3-Faith-Atlas-full.html"
 }
